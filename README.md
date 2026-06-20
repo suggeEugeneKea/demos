@@ -1,4 +1,4 @@
-# neon2rvv
+# demos
 
 For my USACO Stuff.
 
